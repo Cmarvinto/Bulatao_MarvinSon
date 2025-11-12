@@ -11,10 +11,6 @@ body {
   background-size: cover;
 }
 
-.grid-container > div {
-  outline: solid rgba(255, 0, 0, 0.093);
-}
-
 .grid-container {
   display: grid;
   grid-template-columns: repeat(10, 1fr);
@@ -198,5 +194,33 @@ p {
     grid-column: 1 / 11;
     padding-inline: 20px;
     padding-top: 0;
+  }
+}
+.nav-active {
+  display: flex !important;
+  flex-direction: column;
+  position: absolute;
+  top: 80px;
+  right: 20px;
+  background-color: rgba(0, 0, 0, 0.95);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: right;
+  animation: slideIn 0.4s ease;
+  z-index: 999;
+}
+
+.nav-active li {
+  margin: 10px 0;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

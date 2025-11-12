@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CONTACT US PAGE</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Luxurious+Roman&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="top-bar">
+        <a class="logo" href="">My Portfolio</a>
+        <ul>
+          <li>
+            <a href="index.html" target="_blank" title="Direct you to home page"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="about.html"
+              target="_blank"
+              title="Direct you to about page"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="contact.html"
+              target="_self"
+              title="Direct you to contact-us page"
+              >Contact Us</a
+            >
+          </li>
+        </ul>
+        <i class="fa-solid fa-bars menu-bar"></i>
+      </div>
+
+      <div class="profile-pic">
+        <img src="me.jpg" alt="My picture" />
+      </div>
+
+      <div class="intro">
+        <strong><h2>Feel free to reach out !</h2></strong>
+        <ul>
+          <li>
+            <strong>✉️ Email:<br /></strong>
+            <a
+              href="https://mail.google.com/mail/u/0/#inbox"
+              target="_blank"
+              title="Direct to Gmail"
+            >
+              marvinson101@gmail.com</a
+            >
+          </li>
+          <li>
+            <strong>📞 Phone: <br /></strong>
+            +63 9162777606
+          </li>
+          <li>
+            <strong>📍 Address:<br /></strong>
+            Bindoy, Negros Oriental, Philippines
+          </li>
+        </ul>
+      </div>
+      <div class="introo">
+        <strong><h2>Social Links:</h2></strong>
+        <ul>
+          <li>
+            <strong>🐱 GitHub:</strong>
+            <a
+              href="https://github.com/Cmarvinto/Bulatao_MarvinSon"
+              target="_blank"
+              title="Direct to Github"
+              >https://github.com/Cmarvinto</a
+            >
+          </li>
+          <li>
+            <strong>📘 Facebook:</strong>
+            <a
+              href="https://web.facebook.com/cmarvinto"
+              target="_blank"
+              title="Direct to Facebook"
+              >https://web.facebook.com/cmarvinto</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+    <script>
+      const menuBar = document.querySelector(".menu-bar");
+      const navList = document.querySelector(".top-bar ul");
+
+      menuBar.addEventListener("click", () => {
+        navList.classList.toggle("nav-active");
+      });
+    </script>
+  </body>
+</html>
